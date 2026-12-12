@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demostracion de Output en Javascript</title>
+</head>
+<body>
+  <h1>Demostracion de Output en Javascript</h1>
+
+  <button id="btn-alerta" type="button">Mostrar nombre</button>
+
+  <p id="parrafo"></p>
+  <button id="btn-actualizar" type="button">Actualizar texto</button>
+
+  <script>
+    window.addEventListener('load', () => {
+      console.log('La pagina se ha cargado correctamente.');
+    });
+
+    const botonAlerta = document.getElementById('btn-alerta');
+    const parrafo = document.getElementById('parrafo');
+    const botonActualizar = document.getElementById('btn-actualizar');
+
+    botonAlerta.addEventListener('click', () => {
+      alert('Camila Navarro Madero');
+    });
+
+    botonActualizar.addEventListener('click', () => {
+      parrafo.textContent = '¡Texto actualizado con Javascript!';
+    });
+  </script>
+</body>
+</html>
